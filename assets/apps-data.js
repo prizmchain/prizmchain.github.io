@@ -1,8 +1,20 @@
 window.PRIZM_APP_CATALOG = {
   "artistId": 1839727056,
-  "generatedAt": "2026-11-24T12:32:45.570Z",
+  "generatedAt": "2026-11-29T10:29:16.419Z",
   "source": "https://itunes.apple.com/lookup?id=1839727056&entity=software&country=us&limit=200",
   "apps": [
+    {
+      "id": 6823166122,
+      "slug": "echotake-slow-down-music",
+      "name": "EchoTake: Slow Down Music",
+      "genre": "Music",
+      "version": "1.0.0",
+      "description": "Less reaching for your phone. More time with your instrument.\n\nEchoTake turns your lesson recordings and videos into focused music practice. Pick a difficult phrase, hear the example, play your turn and compare. For guitar, piano or any instrument you are learning by ear.\n\nWATCH. PLAY. COMPARE.\nLesson Mirror connects the whole round: reference playback, preparation time, automatic audio recording and comparison. Hear the example, then your own take. Your performance plays back as recorded, without pitch correction or a score.\n\nMAKE THE DIFFICULT PART MANAGEABLE\n• Save A–B phrases and repeat just the passage you need.\n• Slow audio to 0.5x or speed it up to 1.5x. Transpose audio by up to 12 semitones in either direction.\n• Watch video at 0.5–1.25x, zoom up to 3x and keep a reference frame visible during your turn. Video has no independent pitch adjustment.\n• Play along, or alternate listening and playing without recording.\n\nYOUR LESSONS, READY OFFLINE\nImport supported audio and video from Files or the system Photos picker. Imported lessons and recordings are stored on your device. No account, ads or analytics SDKs. A cloud-only source file may need downloading before import; purchases and restoration use Apple's services.\n\nSTART FREE. EXPAND WITH LIFETIME.\nTry the included audio and video samples, or import two of your own lessons with two saved phrases each. Basic looping, speed control, audio transposition, video zoom and 1–3-round Lesson Mirror sessions are free. Export your original takes and back up your library without purchasing.\n\nEchoTake Lifetime is one optional purchase, with no subscription. Remove lesson and phrase count limits, subject to device storage, and unlock up to 20 rounds, gradual speed increases, automatic phrase sequences and processed export of your own audio phrases. The local App Store price is shown before purchase.\n\nKEEP WHAT MATTERS\nKeep, rename, export or delete takes. Unkept temporary takes are cleaned up automatically; keep important performances and export a backup. Restoring a purchase does not restore lesson files.\n\nRecording requires microphone permission. Practice runs while the app is active and stops when interrupted or locked. Import only content you are entitled to use. Protected media and streaming downloads are not supported.\n\nStart with a sample. Find one phrase. Listen to your next take.\n\nTerms of Use: https://prizmchain.github.io/echotake-terms-of-service.html\nPrivacy Policy: https://prizmchain.github.io/echotake-privacy-policy.html",
+      "releaseDate": "2026-11-28T21:13:59Z",
+      "url": "https://apps.apple.com/us/app/echotake-slow-down-music/id6823166122",
+      "icon": "assets/icons/6823166122.jpg",
+      "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/28/d4/cd/28d4cdd6-9281-cf8f-b37a-63b94ce6415d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
+    },
     {
       "id": 6782553911,
       "slug": "planmark-room-scanner",
