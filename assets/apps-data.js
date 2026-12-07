@@ -1,6 +1,6 @@
 window.PRIZM_APP_CATALOG = {
   "artistId": 1839727056,
-  "generatedAt": "2026-12-06T10:27:31.938Z",
+  "generatedAt": "2026-12-07T11:38:51.490Z",
   "source": "https://itunes.apple.com/lookup?id=1839727056&entity=software&country=us&limit=200",
   "apps": [
     {
@@ -8,12 +8,12 @@ window.PRIZM_APP_CATALOG = {
       "slug": "bb-break-bread-bible-prayer",
       "name": "BB - Break Bread: Bible Prayer",
       "genre": "Lifestyle",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "description": "Break Bread connects daily Scripture, private reflection, and prayer with a Christian community.\n\nStart with the passage for your local day. Leave one private line or join that day's Scripture conversation. Share prayer requests anonymously, pray for others, and use report or block controls when needed.\n\nAI-assisted faith counsel helps organize spiritual questions toward prayer with clear safety boundaries. It does not replace pastoral, medical, mental-health, legal, or emergency support.\n\nThe Weekly Prayer Companion pairs you with one person for seven days, without profile browsing, photos, contact exchange, or open-ended chat.\n\nCore Scripture, community, prayer, safety, and crisis features are free. Optional Supporter access funds the service and unlocks extended counsel, the full original music library, and additional active seven-day programs.\n\nTerms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
-      "releaseDate": "2026-12-05T18:21:21Z",
+      "releaseDate": "2026-12-06T19:49:55Z",
       "url": "https://apps.apple.com/us/app/bb-break-bread-bible-prayer/id6799021632",
       "icon": "assets/icons/6799021632.jpg",
-      "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f8/ad/02/f8ad0219-0d11-966d-21a6-52b4413754a4/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"
+      "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/45/b4/2a/45b42af4-7294-482b-1600-a7d15231aaf1/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"
     },
     {
       "id": 6823166122,
