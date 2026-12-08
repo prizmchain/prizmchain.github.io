@@ -1,19 +1,31 @@
 window.PRIZM_APP_CATALOG = {
   "artistId": 1839727056,
-  "generatedAt": "2026-12-07T11:38:51.490Z",
+  "generatedAt": "2026-12-08T13:18:29.872Z",
   "source": "https://itunes.apple.com/lookup?id=1839727056&entity=software&country=us&limit=200",
   "apps": [
+    {
+      "id": 6831425540,
+      "slug": "lavagoal-car-soccer",
+      "name": "LavaGoal: Car Soccer",
+      "genre": "Games",
+      "version": "1.0",
+      "description": "Your court. Your kind of goal. LavaGoal is arcade car soccer where a clever bounce can matter as much as a well-timed jump. Drive, double jump and boost into the ball, then challenge someone sitting beside you.\n\nBefore a panel match, each player chooses a rebound panel's position and angle. Preview the bounce, lift the ball or keep it low, and use either player's panel to find a route to goal. The court becomes part of your tactics.\n\n• Play local 1v1 on two phones, with a two-minute match clock and golden-goal overtime for ties.\n• Take on the AI, practise freely or try three court challenges built around panel bounces.\n• Watch goal replays and see the panel contacts along the ball's path.\n• Choose your car and colour, and turn on landing assist when you want help getting upright.\n\nLocal multiplayer requires two compatible iPhones with LavaGoal installed, the same app version, the same Wi-Fi network and local network permission. Each player uses their own phone.\n\nBuy once for the full game. No ads, subscriptions or in-app purchases. Set your panel, take your shot and see whose idea wins the next match.\n\nTerms of Service\nhttps://prizmchain.github.io/lavagoal-terms-of-service.html\n\nPrivacy Policy\nhttps://prizmchain.github.io/lavagoal-privacy-policy.html",
+      "releaseDate": "2026-12-08T04:57:16Z",
+      "url": "https://apps.apple.com/us/app/lavagoal-car-soccer/id6831425540",
+      "icon": "assets/icons/6831425540.jpg",
+      "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/19/40/75/19407596-4feb-4286-8df9-b97dae15b5bd/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"
+    },
     {
       "id": 6799021632,
       "slug": "bb-break-bread-bible-prayer",
       "name": "BB - Break Bread: Bible Prayer",
       "genre": "Lifestyle",
-      "version": "1.1.3",
+      "version": "1.1.4",
       "description": "Break Bread connects daily Scripture, private reflection, and prayer with a Christian community.\n\nStart with the passage for your local day. Leave one private line or join that day's Scripture conversation. Share prayer requests anonymously, pray for others, and use report or block controls when needed.\n\nAI-assisted faith counsel helps organize spiritual questions toward prayer with clear safety boundaries. It does not replace pastoral, medical, mental-health, legal, or emergency support.\n\nThe Weekly Prayer Companion pairs you with one person for seven days, without profile browsing, photos, contact exchange, or open-ended chat.\n\nCore Scripture, community, prayer, safety, and crisis features are free. Optional Supporter access funds the service and unlocks extended counsel, the full original music library, and additional active seven-day programs.\n\nTerms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
-      "releaseDate": "2026-12-06T19:49:55Z",
+      "releaseDate": "2026-12-07T19:07:45Z",
       "url": "https://apps.apple.com/us/app/bb-break-bread-bible-prayer/id6799021632",
       "icon": "assets/icons/6799021632.jpg",
-      "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/45/b4/2a/45b42af4-7294-482b-1600-a7d15231aaf1/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"
+      "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/55/35/17/55351745-2597-48c3-e28c-1c3cf62b20b8/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"
     },
     {
       "id": 6823166122,
