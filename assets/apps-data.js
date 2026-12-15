@@ -1,8 +1,32 @@
 window.PRIZM_APP_CATALOG = {
   "artistId": 1839727056,
-  "generatedAt": "2026-12-08T13:18:29.872Z",
+  "generatedAt": "2026-12-15T21:44:25.796Z",
   "source": "https://itunes.apple.com/lookup?id=1839727056&entity=software&country=us&limit=200",
   "apps": [
+    {
+      "id": 6823117186,
+      "slug": "offland-unplug-grow",
+      "name": "OFFLAND - Unplug & Grow",
+      "genre": "Productivity",
+      "version": "1.0.0",
+      "description": "Grow your world by completing focus sessions. Choose Meadow, set a duration and begin. Completed sessions earn growth; cancelled sessions do not. Review your focus time, completed sessions and longest session in Insights. App protection and notifications are optional. No Screen Time usage data is collected, and no baseline is required.\n\nComplete focus sessions to meet and invite residents, then build homes and shared spaces. The free Meadow includes two residents and three basic projects. Choose collections, earn pieces through completed focus sessions and place them in your world. Additional home styles and selected collection pieces are included with Plus.\n\nMeadow, basic focus, weekly history and basic widgets are free. OFFLAND Plus is available by monthly subscription or one-time purchase for nine additional worlds, world styling, extended history and advanced widgets. Monthly subscriptions renew automatically unless cancelled. Worlds and records are preserved after expiry. Purchases do not grant growth. Focus and world progress stay on your iPhone; Apple and RevenueCat process purchases separately.\n\nPlus includes nine additional worlds. Styling unlocks as you reach stages 3, 5 and 7.\n\nTerms of Use: https://prizmchain.github.io/offland-terms-of-service.html\nPrivacy Policy: https://prizmchain.github.io/offland-privacy-policy.html",
+      "releaseDate": "2026-12-15T17:49:31Z",
+      "url": "https://apps.apple.com/us/app/offland-unplug-grow/id6823117186",
+      "icon": "assets/icons/6823117186.jpg",
+      "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/da/14/dd/da14ddcb-d900-53d0-53bd-4ddfccdabe05/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"
+    },
+    {
+      "id": 6807068781,
+      "slug": "tintable-adult-coloring-book",
+      "name": "Tintable: Adult Coloring Book",
+      "genre": "Entertainment",
+      "version": "1.2.1",
+      "description": "A relaxing adult coloring book that keeps unfolding. Tap a region to fill it with color, find the hidden portal, and step into the next scene.\n\n• 100+ illustrated worlds and 400+ scenes: cats, cozy cafés, dinosaurs, deep-sea lanterns, secret gardens, outer space, and more\n• Tap to fill, or switch to the pencil for fine details\n• Every world is a four-scene journey linked by hidden portals\n• Calm, stress-relieving coloring with no timers and no ads\n• Works offline, and your artwork stays on your device\n• Share your finished scenes\n• Made for iPhone and iPad, with Apple Pencil support\n\nStart free with 3 complete four-scene worlds. Unlock the full library with a monthly or annual subscription (with a 7-day free trial for first-time annual subscribers) or a one-time lifetime purchase. Purchases and renewals are handled by Apple. You can manage or cancel a subscription in your App Store account settings.\n\nTintable Terms of Service:\nhttps://prizmchain.github.io/tintable-terms-of-service.html\n\nApple Standard EULA:\nhttps://www.apple.com/legal/internet-services/itunes/dev/stdeula/\n\nPrivacy Policy:\nhttps://prizmchain.github.io/tintable-privacy-policy.html",
+      "releaseDate": "2026-12-14T18:59:57Z",
+      "url": "https://apps.apple.com/us/app/tintable-adult-coloring-book/id6807068781",
+      "icon": "assets/icons/6807068781.jpg",
+      "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f8/c9/b5/f8c9b5c4-ecb5-1dc6-86ad-e7582e3a232f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
+    },
     {
       "id": 6831425540,
       "slug": "lavagoal-car-soccer",
@@ -218,18 +242,6 @@ window.PRIZM_APP_CATALOG = {
       "url": "https://apps.apple.com/us/app/quietlog-noise-recorder/id6782009574",
       "icon": "assets/icons/6782009574.jpg",
       "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4f/5d/b6/4f5db639-a339-7e6f-89f4-5a51b060802c/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"
-    },
-    {
-      "id": 6807068781,
-      "slug": "tintable-coloring-book",
-      "name": "Tintable: Coloring Book",
-      "genre": "Graphics & Design",
-      "version": "1.2.0",
-      "description": "Color one closed area at a time, then zoom through a marked object to continue in a connected scene.\n\nEach world is a four-scene journey. Tap to fill regions, choose from the built-in palettes, and follow the portal when it opens. Undo, redo, erase, or reset whenever you need to. Finished artwork can be exported with the iOS share sheet.\n\nYour coloring progress stays on this device. The app has no account, advertising, or analytics.\n\nA subscription opens the full library and includes new worlds as they are released. Purchases and renewals are handled by Apple. You can manage or cancel the subscription in your App Store account settings.\n\nTintable Terms of Service:\nhttps://prizmchain.github.io/tintable-terms-of-service.html\n\nApple Standard EULA:\nhttps://www.apple.com/legal/internet-services/itunes/dev/stdeula/\n\nPrivacy Policy:\nhttps://prizmchain.github.io/tintable-privacy-policy.html",
-      "releaseDate": "2026-10-23T21:50:43Z",
-      "url": "https://apps.apple.com/us/app/tintable-coloring-book/id6807068781",
-      "icon": "assets/icons/6807068781.jpg",
-      "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/74/3c/aa/743caaa9-6204-be41-0885-34c4194fbe47/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
     },
     {
       "id": 6758996727,
