@@ -187,17 +187,17 @@
       <div class="header">
         <div class="logo">D</div>
         <h1>Privacy Policy</h1>
-        <p class="last-updated">Last Updated: March 24, 2026</p>
+        <p class="last-updated">Last Updated: December 16, 2026</p>
       </div>
 
       <div class="highlight-box">
         <h3>Your Privacy Matters</h3>
-        <p><strong>DaySlip is a 100% local app.</strong> All your data stays on your device. We do not collect, store, or transmit your activity entries to any server. We do not
-  require an account, email, or any personal information. We do not sell or share your data with third parties.</p>
+        <p><strong>Your receipts stay on your device.</strong> We do not collect, store, or transmit your entries, titles, or photos to any server. We do not
+  require an account or email. We do not sell your data or track you across other apps or websites. Purchases use Apple and RevenueCat, which receive only the limited data described below.</p>
       </div>
 
       <h2>1. Introduction</h2>
-      <p>This Privacy Policy explains how DaySlip ("the App", "we", "us", or "our") handles your information. DaySlip is a daily activity receipt generator that operates entirely on
+      <p>This Privacy Policy explains how DaySlip ("the App", "we", "us", or "our") handles your information. DaySlip is a daily activity receipt generator. Receipts are created and kept on
   your device. We are committed to protecting your privacy and being transparent about our practices.</p>
 
       <h2>2. Information We Collect</h2>
@@ -208,15 +208,15 @@
         <li>Names, email addresses, or phone numbers</li>
         <li>Account credentials or login information</li>
         <li>Your daily activity entries or receipt content</li>
-        <li>Photos, contacts, or files from your device</li>
+        <li>Photos, contacts, or files from your device (a photo you add to a receipt is processed and kept on your device only)</li>
         <li>GPS location or precise location data</li>
         <li>Browsing history</li>
         <li>Advertising identifiers or device fingerprints</li>
-        <li>Analytics or usage tracking data</li>
+        <li>Data that tracks you across other companies’ apps or websites</li>
       </ul>
 
       <h3>2.2 Data Stored Locally on Your Device</h3>
-      <p>The following data is stored only on your device using AsyncStorage and is never transmitted to any server:</p>
+      <p>The following data is stored on your device and is not sent to us, except where noted. If you use iCloud or computer backups, Apple may include app data in your own backup.</p>
 
       <table class="data-table">
         <tr>
@@ -236,13 +236,23 @@
         </tr>
         <tr>
           <td><strong>Activity Entries</strong></td>
-          <td>Current session receipt items</td>
-          <td><span class="badge badge-green">Device only (session)</span></td>
+          <td>Your current draft, saved receipts, and templates</td>
+          <td><span class="badge badge-green">Device only</span></td>
+        </tr>
+        <tr>
+          <td><strong>Receipt Photo</strong> (version 1.5.0 and later)</td>
+          <td>If you add a photo, the app turns it into a black-and-white dot image for the receipt. No copy of the original is kept.</td>
+          <td><span class="badge badge-green">Device only</span></td>
+        </tr>
+        <tr>
+          <td><strong>App Event Counts</strong></td>
+          <td>Count in-app events, such as saving a receipt, without their content</td>
+          <td><span class="badge badge-green">Device only, except the purchase counts in 2.3</span></td>
         </tr>
       </table>
 
       <h3>2.3 Data Processed by Third-Party Services</h3>
-      <p>When you make an in-app purchase, the following third-party services are involved:</p>
+      <p>The following third-party services handle in-app purchases:</p>
 
       <table class="data-table">
         <tr>
@@ -257,19 +267,23 @@
         </tr>
         <tr>
           <td><strong>RevenueCat</strong></td>
-          <td>In-app purchase management</td>
-          <td>Anonymous device identifier, purchase status</td>
+          <td>In-app purchase management and purchase statistics</td>
+          <td>Anonymous identifier, purchase status, and basic device and app information such as app version. From version 1.5.0, also the purchase statistics below</td>
         </tr>
       </table>
 
-      <p>We do NOT use any advertising networks, behavioral tracking, analytics services, or crash reporting tools.</p>
+      <p><strong>Purchase statistics (version 1.5.0 and later):</strong> To understand and improve the PRO purchase screen, RevenueCat receives how many times the screen was opened and from
+  which part of the app, how many times a purchase was started, cancelled, or failed, how many times the price could not be loaded, and the last purchase error code. This is linked only to an
+  anonymous identifier and never includes your receipts, titles, or photos.</p>
+
+      <p>We do NOT use advertising networks, cross-app tracking, or crash reporting tools.</p>
 
       <h2>3. How We Use Information</h2>
-      <p>Since DaySlip operates locally, there is minimal data processing:</p>
+      <p>Since DaySlip operates locally, data processing is limited:</p>
       <ul>
         <li><strong>Local preferences:</strong> Your theme and purchase status are stored on-device for app functionality</li>
-        <li><strong>In-app purchases:</strong> RevenueCat processes purchase verification using an anonymous identifier</li>
-        <li><strong>Image export:</strong> When you tap "PRINT RECEIPT", the receipt is rendered as an image locally on your device — no server involved</li>
+        <li><strong>In-app purchases:</strong> RevenueCat verifies purchases and provides purchase statistics using an anonymous identifier</li>
+        <li><strong>Image export:</strong> When you save or share a receipt, it is rendered as an image locally on your device — no server involved</li>
         <li><strong>Sharing:</strong> When you share a receipt image, it goes through the native iOS share sheet — we have no involvement in or visibility into this process</li>
       </ul>
 
@@ -282,54 +296,55 @@
           <th>Required</th>
         </tr>
         <tr>
-          <td><strong>None</strong></td>
-          <td>DaySlip does not request any special permissions</td>
-          <td><span class="badge badge-green">N/A</span></td>
+          <td><strong>Photos (add only)</strong></td>
+          <td>Save a receipt image when you tap "Save to Photos" (version 1.5.0 and later)</td>
+          <td><span class="badge badge-blue">Optional</span></td>
         </tr>
       </table>
 
-      <p>DaySlip does NOT request access to your camera, microphone, contacts, location, photos library, or push notifications.</p>
+      <p>DaySlip does NOT request access to your camera, microphone, contacts, location, or push notifications, and it cannot read your photo library. When you add a photo to a receipt, the iOS photo picker gives the app only the photo you choose.</p>
 
       <h2>5. In-App Purchases</h2>
       <p>DaySlip PRO is available as a one-time lifetime purchase:</p>
       <ul>
         <li>Purchases are processed by <strong>Apple</strong> and managed through <strong>RevenueCat</strong></li>
         <li>We do NOT receive your payment information or Apple ID</li>
-        <li>RevenueCat receives only an anonymous device identifier and purchase status</li>
+        <li>RevenueCat receives only the data described in section 2.3</li>
         <li>You can restore purchases on any device using the same Apple ID</li>
         <li>This is a one-time purchase — no subscriptions, no recurring charges</li>
       </ul>
 
       <h2>6. Data Retention</h2>
       <ul>
-        <li><strong>Activity entries:</strong> Session-based, cleared when you tap "Clear All" or close the app</li>
+        <li><strong>Activity entries:</strong> Saved receipts and their photos stay on your device until you delete them or uninstall the app</li>
         <li><strong>Preferences:</strong> Stored locally until you uninstall the app</li>
         <li><strong>Purchase status:</strong> Stored locally; can be restored via Apple ID after reinstall</li>
+        <li><strong>Purchase data:</strong> RevenueCat keeps the data in section 2.3 under its own policy</li>
         <li><strong>Exported images:</strong> Saved to your device or shared via the share sheet — we have no access</li>
       </ul>
-      <p>Uninstalling the app removes all locally stored data. Your in-app purchase can be restored via your Apple ID.</p>
+      <p>Uninstalling the app removes the data it stored on your device. Images you saved to Photos remain there. Your in-app purchase can be restored via your Apple ID.</p>
 
       <h2>7. Children's Privacy</h2>
-      <p>DaySlip is rated 4+ and is safe for all ages. We do not collect any personal information from any user, including children. The app does not contain user-generated content
+      <p>DaySlip is rated 4+ and is safe for all ages. We do not ask any user, including children, for personal information. The app does not contain user-generated content
   sharing, social features, or any mechanism that could expose personal information.</p>
 
       <h2>8. Your Rights</h2>
 
       <h3>8.1 Data Control</h3>
       <ul>
-        <li>All your data is on your device — you have full control</li>
-        <li>Delete activity entries at any time using "Clear All"</li>
-        <li>Uninstall the app to remove all stored data</li>
-        <li>No server-side data to request deletion of (we don't have any)</li>
+        <li>Your receipts are on your device — you have full control</li>
+        <li>Delete saved receipts at any time from the Archive</li>
+        <li>Uninstall the app to remove the data stored on your device</li>
+        <li>To ask about or delete purchase data held by RevenueCat, email us at the address below</li>
       </ul>
 
       <h3>8.2 EU Users (GDPR)</h3>
-      <p>Since DaySlip does not collect or process personal data on any server, GDPR obligations are minimal. However, if you have questions about RevenueCat's data processing, please
+      <p>Your receipts are never processed on a server. RevenueCat processes the limited purchase data in section 2.3 for us. You may contact us to access or delete it. For details, please
    refer to <a href="https://www.revenuecat.com/privacy" target="_blank">RevenueCat's Privacy Policy</a>.</p>
 
       <h2>9. International Users</h2>
-      <p>DaySlip is available worldwide in 7 languages (English, Korean, Japanese, Chinese, German, French, Spanish). Since all data is processed locally on your device, no
-  cross-border data transfer occurs for core app functionality. In-app purchase processing may involve Apple and RevenueCat servers in their respective regions.</p>
+      <p>DaySlip is available worldwide in 10 languages (English, Korean, Japanese, Chinese, German, French, Spanish, Italian, Portuguese, Indonesian). Receipts are processed on your device, so no
+  cross-border transfer occurs for them. In-app purchase processing and purchase statistics may involve Apple and RevenueCat servers in their respective regions.</p>
 
       <h2>10. Changes to This Policy</h2>
       <p>We may update this Privacy Policy from time to time. We will notify you by:</p>
@@ -363,7 +378,7 @@
           </tr>
           <tr>
             <td>Do we use analytics or tracking?</td>
-            <td><strong>No</strong></td>
+            <td><strong>Anonymous purchase statistics only (1.5.0 and later). No cross-app tracking</strong></td>
           </tr>
           <tr>
             <td>Do we sell your data?</td>
@@ -371,11 +386,11 @@
           </tr>
           <tr>
             <td>Do we share data with third parties?</td>
-            <td><strong>Only Apple and RevenueCat for purchases</strong></td>
+            <td><strong>Only Apple and RevenueCat, for purchases and purchase statistics</strong></td>
           </tr>
           <tr>
             <td>Do we need any device permissions?</td>
-            <td><strong>No</strong></td>
+            <td><strong>Optional: adding images to Photos (1.5.0 and later)</strong></td>
           </tr>
           <tr>
             <td>Is it safe for children?</td>
@@ -383,11 +398,11 @@
           </tr>
           <tr>
             <td>Can you delete your data?</td>
-            <td><strong>Yes — Clear All or uninstall</strong></td>
+            <td><strong>Yes — delete receipts in the Archive or uninstall</strong></td>
           </tr>
           <tr>
             <td>Does the app work offline?</td>
-            <td><strong>Yes — 100% offline capable</strong></td>
+            <td><strong>Yes — except buying and restoring PRO</strong></td>
           </tr>
         </table>
       </div>
