@@ -1,8 +1,20 @@
 {
   "artistId": 1839727056,
-  "generatedAt": "2026-12-15T21:44:25.796Z",
+  "generatedAt": "2026-12-16T13:30:23.453Z",
   "source": "https://itunes.apple.com/lookup?id=1839727056&entity=software&country=us&limit=200",
   "apps": [
+    {
+      "id": 6756882811,
+      "slug": "focused-study-planner",
+      "name": "Focused: Study Planner",
+      "genre": "Education",
+      "version": "1.1",
+      "description": "Focused is a study planner built for students who need more than a simple to-do list.\n\nPlan each exam, organize subjects, start focused study sessions, and review mistakes before they become weak spots. Focused helps you turn a big test goal into daily actions you can actually follow.\n\nKey features:\n • Study planner for exams, subjects, and daily tasks\n • Focus timer for deep study sessions\n • Exam tracker with D-Day countdowns\n • Wrong-answer review to capture and revisit mistakes\n • Study history and stats to see where your time goes\n • Your study timer on the Lock Screen and in the Dynamic Island, plus home screen widgets\n • Two-column layout on iPhone Duo and in landscape\n\nFree and Pro:\nFocused is free to start. The free version includes core study planning, focus sessions, D-Day tracking, basic stats, limited subjects, and a limited wrong-answer review queue.\n\nFocused Pro unlocks advanced planning and long-term study management, including unlimited subjects, unlimited wrong answers, re-planning the rest of your day, monthly stats, all themes and share cards, and full widget access.\n\nFocused Pro is available through optional in-app purchases. Prices and available plans are shown in the app before purchase.\n\nFocused is useful for school exams, college entrance prep, certification study, homework planning, revision routines, and self-study schedules.\n\nInstead of only tracking time, Focused connects your plan, focus sessions, mistakes, and progress in one study workflow.\n\nTerms of Service: https://prizmchain.github.io/focused-terms-of-service.html\nPrivacy Policy: https://prizmchain.github.io/focused-privacy-policy.html",
+      "releaseDate": "2026-12-15T18:23:54Z",
+      "url": "https://apps.apple.com/us/app/focused-study-planner/id6756882811",
+      "icon": "assets/icons/6756882811.jpg",
+      "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ec/f2/7b/ecf27bb2-49b1-cd12-886b-c40c25e659e2/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg"
+    },
     {
       "id": 6823117186,
       "slug": "offland-unplug-grow",
@@ -434,18 +446,6 @@
       "url": "https://apps.apple.com/us/app/pang-circuit-stack-10/id6794721171",
       "icon": "assets/icons/6794721171.jpg",
       "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ac/a9/3b/aca93bf3-324e-525e-8a85-c2e5aa6ca8c6/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg"
-    },
-    {
-      "id": 6756882811,
-      "slug": "focused-study-planner",
-      "name": "Focused: Study Planner",
-      "genre": "Education",
-      "version": "1.0",
-      "description": "Focused is a study planner built for students who need more than a simple to-do list.\n\nPlan each exam, organize subjects, start focused study sessions, and review mistakes before they become weak spots. Focused helps you turn a big test goal into daily actions you can actually follow.\n\nKey features:\n • Study planner for exams, subjects, and daily tasks\n • Focus timer for deep study sessions\n • Exam tracker with D-Day countdowns\n • Wrong-answer review to capture and revisit mistakes\n • Study history and stats to see where your time goes\n • Clean widgets and Live Activities for quick progress checks\n\nFree and Pro:\n  Focused is free to start. The free version includes core study planning, focus sessions, D-Day tracking, basic stats, limited subjects, and a limited wrong-answer\n  review queue.\n\nFocused Pro unlocks advanced planning and long-term study management, including unlimited subjects, unlimited wrong-answer reviews, advanced D-Day replanning,\n  extended stats, premium themes, and full widget access.\n\nFocused Pro is available through optional in-app purchases. Prices and available plans are shown in the app before purchase.\n\nFocused is useful for school exams, college entrance prep, certification study, homework planning, revision routines, and self-study schedules.\n\nInstead of only tracking time, Focused connects your plan, focus sessions, mistakes, and progress in one study workflow.\n\nTerms of Service: https://prizmchain.github.io/focused-terms-of-service.html\nPrivacy Policy: https://prizmchain.github.io/focused-privacy-policy.html",
-      "releaseDate": "2026-06-03T22:28:12Z",
-      "url": "https://apps.apple.com/us/app/focused-study-planner/id6756882811",
-      "icon": "assets/icons/6756882811.jpg",
-      "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cd/45/c7/cd45c76e-8b73-7d55-7de2-bfec2c5045e2/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg"
     },
     {
       "id": 6753330446,
