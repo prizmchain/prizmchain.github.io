@@ -1,19 +1,55 @@
 window.PRIZM_APP_CATALOG = {
   "artistId": 1839727056,
-  "generatedAt": "2026-12-16T13:30:23.453Z",
+  "generatedAt": "2026-12-17T08:30:00.937Z",
   "source": "https://itunes.apple.com/lookup?id=1839727056&entity=software&country=us&limit=200",
   "apps": [
+    {
+      "id": 6789324545,
+      "slug": "snore-recorder-bedside-audio",
+      "name": "Snore Recorder - Bedside Audio",
+      "genre": "Health & Fitness",
+      "version": "1.4",
+      "description": "Your partner says you snore. Now you can hear it yourself—and find out what actually helps.\n\nBedside Audio turns an overnight recording into a focused morning review. Instead of searching through hours of audio, hear selected snore-like clips, see when they happened, and compare how your nights change over time.\n\nONE TAP AT BEDTIME\n• Place your iPhone beside the bed, start recording, and lock the screen.\n• Bedside Audio continues recording in the background.\n• In the morning, see detected clip count, snore time included in the score, relative peak level, and your nightly score.\n\nHEAR THE EVIDENCE\n• Replay selected clips directly from the timeline.\n• Jump to marked moments without scrubbing through a full-night file.\n• Review uncertain clips and correct sounds that were classified incorrectly.\n\nBUILD YOUR BASELINE\n• Compare nightly scores and snore load as your history grows.\n• Notice quieter and louder nights with a clear seven-night view.\n• Keep dated results available on your iPhone.\n\nPRIVATE BY DESIGN\n• No account required.\n• No automatic cloud upload.\n• Analysis, results, and selected replay clips stay on this iPhone unless you choose to share them.\n• Delete individual nights whenever you want.\n\nTry 3 nights free. Then keep everything with one lifetime purchase—no subscription.\n\nBedside Audio is a wellness and awareness tool. It does not diagnose, monitor, or treat sleep apnea or any medical condition. Detection can vary with phone placement, room noise, and other people nearby.",
+      "releaseDate": "2026-12-16T21:15:25Z",
+      "url": "https://apps.apple.com/us/app/snore-recorder-bedside-audio/id6789324545",
+      "icon": "assets/icons/6789324545.jpg",
+      "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/49/a9/c7/49a9c7ba-589c-16ac-4cd0-2584eb8929a9/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"
+    },
+    {
+      "id": 6760953122,
+      "slug": "dayslip-daily-receipt-maker",
+      "name": "DaySlip: Daily Receipt Maker",
+      "genre": "Graphics & Design",
+      "version": "1.5.0",
+      "description": "Keep your day as a receipt.\n\nRecord activities with quantities and units, or close the day with three short reflections. Start with editable study, together, travel and after-work examples. Save slips on this device, revisit your archive and see a seven-day summary.\n\nAdd one photo and it prints in dots, like thermal paper. Save to Photos or share as a receipt, a 9:16 story, a 3:4 post or a 1:1 square. Classic and Blueprint are free to export, and every design and photo can be previewed before you pay. PRO adds 10 premium designs including Sakura, Ticket and Noir, photos in your exports, custom titles, reusable routine templates and images without the DaySlip signature. One payment unlocks PRO for life; no subscription.\n\nNo account required. Your receipts stay on this device. Purchases and restoring PRO require an Apple account and a connection.\n\nTerms of Use: https://prizmchain.github.io/dayslip-terms-of-service.html\nPrivacy Policy: https://prizmchain.github.io/dayslip-privacy-policy.html",
+      "releaseDate": "2026-12-16T20:06:28Z",
+      "url": "https://apps.apple.com/us/app/dayslip-daily-receipt-maker/id6760953122",
+      "icon": "assets/icons/6760953122.jpg",
+      "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a8/1e/d8/a81ed8d7-b94c-f7cd-c0b1-1a144390a178/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"
+    },
     {
       "id": 6756882811,
       "slug": "focused-study-planner",
       "name": "Focused: Study Planner",
       "genre": "Education",
-      "version": "1.1",
+      "version": "1.1.1",
       "description": "Focused is a study planner built for students who need more than a simple to-do list.\n\nPlan each exam, organize subjects, start focused study sessions, and review mistakes before they become weak spots. Focused helps you turn a big test goal into daily actions you can actually follow.\n\nKey features:\n • Study planner for exams, subjects, and daily tasks\n • Focus timer for deep study sessions\n • Exam tracker with D-Day countdowns\n • Wrong-answer review to capture and revisit mistakes\n • Study history and stats to see where your time goes\n • Your study timer on the Lock Screen and in the Dynamic Island, plus home screen widgets\n • Two-column layout on iPhone Duo and in landscape\n\nFree and Pro:\nFocused is free to start. The free version includes core study planning, focus sessions, D-Day tracking, basic stats, limited subjects, and a limited wrong-answer review queue.\n\nFocused Pro unlocks advanced planning and long-term study management, including unlimited subjects, unlimited wrong answers, re-planning the rest of your day, monthly stats, all themes and share cards, and full widget access.\n\nFocused Pro is available through optional in-app purchases. Prices and available plans are shown in the app before purchase.\n\nFocused is useful for school exams, college entrance prep, certification study, homework planning, revision routines, and self-study schedules.\n\nInstead of only tracking time, Focused connects your plan, focus sessions, mistakes, and progress in one study workflow.\n\nTerms of Service: https://prizmchain.github.io/focused-terms-of-service.html\nPrivacy Policy: https://prizmchain.github.io/focused-privacy-policy.html",
-      "releaseDate": "2026-12-15T18:23:54Z",
+      "releaseDate": "2026-12-16T19:48:08Z",
       "url": "https://apps.apple.com/us/app/focused-study-planner/id6756882811",
       "icon": "assets/icons/6756882811.jpg",
-      "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ec/f2/7b/ecf27bb2-49b1-cd12-886b-c40c25e659e2/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg"
+      "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4a/fa/96/4afa967d-a76c-9967-da99-eaedd7d24c0a/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "id": 6755726235,
+      "slug": "planned-daily-planner",
+      "name": "Planned - Daily Planner",
+      "genre": "Productivity",
+      "version": "2.2.1",
+      "description": "Turn a list of tasks into a realistic day. Planned brings your to-dos, your own schedule, and your Apple Calendar events together in one timeline.\n\nYOUR APPLE CALENDAR, IN THE SAME PLACE\nConnect your calendar and its events appear in Today, Week and Month, and in your widgets, next to your own plans. You choose which calendars to show. Events stay on your device, and Planned never changes your calendar.\n\nAUTOMATIC PLANNING YOU CAN CHECK\nSet your working hours and the buffer between events. Planned places your tasks around what is already on your schedule, tells you why a task did not fit, and lets you review the plan before applying it or undo it afterwards.\n\nA MONTH YOU CAN DECORATE\nUse illustrated stickers, stickers made from your own photos, and notes to turn the month into a paper diary. Resize and rotate them freely.\n\nCORE FEATURES\n- Today timeline, week view, and month calendar\n- One-line event entry and repeating events\n- Tasks with deadlines, priorities, notes, and estimated time\n- Reminders before an event starts\n- Home Screen and Lock Screen widgets\n- Live Activity for the event happening now, on the Lock Screen and in the Dynamic Island\n- Light and dark mode\n\nFREE AND PREMIUM\nTry everything in the planner free for 7 days. After that, you can keep using the free version, which limits how many items you can create. Previewing an automatic plan stays free. Premium is available as a monthly or yearly subscription, or as a one-time Lifetime purchase. Subscriptions renew automatically unless canceled.\n\nPlan a day you can actually finish.\n\nTerms of Use: https://prizmchain.github.io/planned-terms-of-service.html\nPrivacy Policy: https://prizmchain.github.io/planned-privacy-policy.html",
+      "releaseDate": "2026-12-16T17:43:51Z",
+      "url": "https://apps.apple.com/us/app/planned-daily-planner/id6755726235",
+      "icon": "assets/icons/6755726235.jpg",
+      "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/56/21/84/562184ca-dbca-1236-44e9-3a7d75bb035f/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"
     },
     {
       "id": 6823117186,
@@ -280,18 +316,6 @@ window.PRIZM_APP_CATALOG = {
       "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/21/40/b4/2140b43d-089f-917a-939b-2215576b4643/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"
     },
     {
-      "id": 6789324545,
-      "slug": "bedside-audio-snore-recorder",
-      "name": "Bedside Audio - Snore Recorder",
-      "genre": "Health & Fitness",
-      "version": "1.3",
-      "description": "Did you snore last night?\n\nBedside Audio turns an overnight recording into a focused morning review. Instead of searching through hours of audio, hear selected snore-like clips, see when they happened, and compare how your nights change over time.\n\nONE TAP AT BEDTIME\n• Place your iPhone beside the bed, start recording, and lock the screen.\n• Bedside Audio continues recording in the background.\n• In the morning, see detected clip count, snore time included in the score, relative peak level, and your nightly score.\n\nHEAR THE EVIDENCE\n• Replay selected clips directly from the timeline.\n• Jump to marked moments without scrubbing through a full-night file.\n• Review uncertain clips and correct sounds that were classified incorrectly.\n\nBUILD YOUR BASELINE\n• Compare nightly scores and snore load as your history grows.\n• Notice quieter and louder nights with a clear seven-night view.\n• Keep dated results available on your iPhone.\n\nPRIVATE BY DESIGN\n• No account required.\n• No automatic cloud upload.\n• Analysis, results, and selected replay clips stay on this iPhone unless you choose to share them.\n• Delete individual nights whenever you want.\n\nTry your first night free. Continue with one lifetime purchase. No subscription.\n\nBedside Audio is a wellness and awareness tool. It does not diagnose, monitor, or treat sleep apnea or any medical condition. Detection can vary with phone placement, room noise, and other people nearby.\n\nTerms of Use: https://prizmchain.github.io/bedside-terms-of-service.html\nPrivacy Policy: https://prizmchain.github.io/bedside-privacy-policy.html",
-      "releaseDate": "2026-10-16T00:23:51Z",
-      "url": "https://apps.apple.com/us/app/bedside-audio-snore-recorder/id6789324545",
-      "icon": "assets/icons/6789324545.jpg",
-      "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/eb/60/bb/eb60bb61-b567-a865-6c9e-f5755250aed3/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"
-    },
-    {
       "id": 6805845348,
       "slug": "muryn-immersive-soundscapes",
       "name": "Muryn: Immersive Soundscapes",
@@ -304,18 +328,6 @@ window.PRIZM_APP_CATALOG = {
       "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/53/97/3b/53973ba8-b033-4f2c-de44-fd066d3f4cce/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
     },
     {
-      "id": 6760953122,
-      "slug": "dayslip-daily-receipt-maker",
-      "name": "DaySlip: Daily Receipt Maker",
-      "genre": "Graphics & Design",
-      "version": "1.4.0",
-      "description": "Keep your day as a receipt.\n\nRecord activities with quantities and units, or close the day with three short reflections. Start with editable study, together, travel and after-work examples. Save slips on this device, revisit your archive and see a seven-day summary.\n\nPreview and share a receipt image or a 9:16 story with a choice of backgrounds. Classic and Blueprint are free. PRO adds premium designs including Ticket, Botanical and Noir, custom titles, reusable routine templates and images without the DaySlip signature. One payment unlocks PRO for life; no subscription.\n\nNo account required. Your receipts stay on this device. Purchases and restoring PRO require an Apple account and a connection.\n\nTerms of Use: https://prizmchain.github.io/dayslip-terms-of-service.html\nPrivacy Policy: https://prizmchain.github.io/dayslip-privacy-policy.html",
-      "releaseDate": "2026-10-10T19:59:49Z",
-      "url": "https://apps.apple.com/us/app/dayslip-daily-receipt-maker/id6760953122",
-      "icon": "assets/icons/6760953122.jpg",
-      "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/01/ea/4c/01ea4c3e-3e50-25f4-a5e8-57dc9ec8b7a4/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"
-    },
-    {
       "id": 6758237365,
       "slug": "lookup-eye-contact-prompter",
       "name": "LookUp: Eye Contact Prompter",
@@ -326,18 +338,6 @@ window.PRIZM_APP_CATALOG = {
       "url": "https://apps.apple.com/us/app/lookup-eye-contact-prompter/id6758237365",
       "icon": "assets/icons/6758237365.jpg",
       "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a5/d6/2c/a5d62c78-8305-b655-991a-68bfc460af00/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"
-    },
-    {
-      "id": 6755726235,
-      "slug": "planned-daily-planner",
-      "name": "Planned - Daily Planner",
-      "genre": "Productivity",
-      "version": "2.2",
-      "description": "Turn a list of tasks into a realistic day. Planned combines to-dos, calendar events, and time blocking in one clear timeline.\n\nAUTOMATIC PLANNING WITHOUT THE BLACK BOX\nChoose your working hours and transition buffer. Planned proposes a deterministic schedule around your existing calendar, explains conflicts, and lets you review every block before applying it.\n\nCORE FEATURES\n- Automatic time blocking with review and undo\n- Daily timeline, weekly view, and monthly calendar\n- Tasks with deadlines, priorities, notes, and duration\n- Calendar-aware conflict detection\n- Live Activities and home-screen widgets\n- Shareable daily schedule images\n\nPlan the day you can actually finish—not an idealized list you will abandon.",
-      "releaseDate": "2026-10-10T15:17:30Z",
-      "url": "https://apps.apple.com/us/app/planned-daily-planner/id6755726235",
-      "icon": "assets/icons/6755726235.jpg",
-      "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/04/78/6e/04786e5d-6ad4-23c9-8916-b4939f2bb144/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"
     },
     {
       "id": 6814663847,
