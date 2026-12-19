@@ -1,8 +1,32 @@
 window.PRIZM_APP_CATALOG = {
   "artistId": 1839727056,
-  "generatedAt": "2026-12-17T08:30:00.937Z",
+  "generatedAt": "2026-12-19T07:58:02.919Z",
   "source": "https://itunes.apple.com/lookup?id=1839727056&entity=software&country=us&limit=200",
   "apps": [
+    {
+      "id": 6755726235,
+      "slug": "planned-daily-planner",
+      "name": "Planned - Daily Planner",
+      "genre": "Productivity",
+      "version": "2.3.0",
+      "description": "Turn a list of tasks into a realistic day. Planned brings your to-dos, your own schedule, and your Apple Calendar events together in one timeline.\n\nYOUR APPLE CALENDAR, IN THE SAME PLACE\nConnect your calendar and its events appear in Today, Week and Month, and in your widgets, next to your own plans. You choose which calendars to show. Events stay on your device, and Planned never changes your calendar.\n\nAUTOMATIC PLANNING YOU CAN CHECK\nSet your working hours and the buffer between events. Planned places your tasks around what is already on your schedule, tells you why a task did not fit, and lets you review the plan before applying it or undo it afterwards.\n\nA MONTH YOU CAN DECORATE\nUse illustrated stickers, stickers made from your own photos, and notes to turn the month into a paper diary. Resize and rotate them freely.\n\nCORE FEATURES\n- Today timeline, week view, and month calendar\n- One-line event entry and repeating events\n- Tasks with deadlines, priorities, notes, and estimated time\n- Reminders before an event starts\n- Home Screen and Lock Screen widgets\n- Live Activity for the event happening now, on the Lock Screen and in the Dynamic Island\n- Light and dark mode\n\nFREE AND PREMIUM\nTry everything in the planner free for 7 days. After that, you can keep using the free version, which limits how many items you can create. Previewing an automatic plan stays free. Premium is available as a monthly or yearly subscription, or as a one-time Lifetime purchase. Subscriptions renew automatically unless canceled.\n\nPlan a day you can actually finish.\n\nTerms of Use: https://prizmchain.github.io/planned-terms-of-service.html\nPrivacy Policy: https://prizmchain.github.io/planned-privacy-policy.html",
+      "releaseDate": "2026-12-19T02:50:26Z",
+      "url": "https://apps.apple.com/us/app/planned-daily-planner/id6755726235",
+      "icon": "assets/icons/6755726235.jpg",
+      "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ea/16/4d/ea164db5-3a5d-54cb-9df3-098989bbc729/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"
+    },
+    {
+      "id": 6799021632,
+      "slug": "bb-break-bread-bible-prayer",
+      "name": "BB - Break Bread: Bible Prayer",
+      "genre": "Lifestyle",
+      "version": "1.1.5",
+      "description": "Break Bread connects daily Scripture, private reflection, and prayer with a Christian community.\n\nStart with the passage for your local day. Leave one private line or join that day's Scripture conversation. Share prayer requests anonymously, pray for others, and use report or block controls when needed.\n\nAI-assisted faith counsel helps organize spiritual questions toward prayer with clear safety boundaries. It does not replace pastoral, medical, mental-health, legal, or emergency support.\n\nThe Weekly Prayer Companion pairs you with one person for seven days, without profile browsing, photos, contact exchange, or open-ended chat.\n\nCore Scripture, community, prayer, safety, and crisis features are free. Optional Supporter access funds the service and unlocks extended counsel, the full original music library, and additional active seven-day programs.\n\nTerms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
+      "releaseDate": "2026-12-19T00:08:38Z",
+      "url": "https://apps.apple.com/us/app/bb-break-bread-bible-prayer/id6799021632",
+      "icon": "assets/icons/6799021632.jpg",
+      "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3b/93/78/3b9378f0-cad5-a9b5-4c2c-a123ebc87b00/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"
+    },
     {
       "id": 6789324545,
       "slug": "snore-recorder-bedside-audio",
@@ -40,18 +64,6 @@ window.PRIZM_APP_CATALOG = {
       "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4a/fa/96/4afa967d-a76c-9967-da99-eaedd7d24c0a/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg"
     },
     {
-      "id": 6755726235,
-      "slug": "planned-daily-planner",
-      "name": "Planned - Daily Planner",
-      "genre": "Productivity",
-      "version": "2.2.1",
-      "description": "Turn a list of tasks into a realistic day. Planned brings your to-dos, your own schedule, and your Apple Calendar events together in one timeline.\n\nYOUR APPLE CALENDAR, IN THE SAME PLACE\nConnect your calendar and its events appear in Today, Week and Month, and in your widgets, next to your own plans. You choose which calendars to show. Events stay on your device, and Planned never changes your calendar.\n\nAUTOMATIC PLANNING YOU CAN CHECK\nSet your working hours and the buffer between events. Planned places your tasks around what is already on your schedule, tells you why a task did not fit, and lets you review the plan before applying it or undo it afterwards.\n\nA MONTH YOU CAN DECORATE\nUse illustrated stickers, stickers made from your own photos, and notes to turn the month into a paper diary. Resize and rotate them freely.\n\nCORE FEATURES\n- Today timeline, week view, and month calendar\n- One-line event entry and repeating events\n- Tasks with deadlines, priorities, notes, and estimated time\n- Reminders before an event starts\n- Home Screen and Lock Screen widgets\n- Live Activity for the event happening now, on the Lock Screen and in the Dynamic Island\n- Light and dark mode\n\nFREE AND PREMIUM\nTry everything in the planner free for 7 days. After that, you can keep using the free version, which limits how many items you can create. Previewing an automatic plan stays free. Premium is available as a monthly or yearly subscription, or as a one-time Lifetime purchase. Subscriptions renew automatically unless canceled.\n\nPlan a day you can actually finish.\n\nTerms of Use: https://prizmchain.github.io/planned-terms-of-service.html\nPrivacy Policy: https://prizmchain.github.io/planned-privacy-policy.html",
-      "releaseDate": "2026-12-16T17:43:51Z",
-      "url": "https://apps.apple.com/us/app/planned-daily-planner/id6755726235",
-      "icon": "assets/icons/6755726235.jpg",
-      "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/56/21/84/562184ca-dbca-1236-44e9-3a7d75bb035f/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"
-    },
-    {
       "id": 6823117186,
       "slug": "offland-unplug-grow",
       "name": "OFFLAND - Unplug & Grow",
@@ -86,18 +98,6 @@ window.PRIZM_APP_CATALOG = {
       "url": "https://apps.apple.com/us/app/lavagoal-car-soccer/id6831425540",
       "icon": "assets/icons/6831425540.jpg",
       "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/19/40/75/19407596-4feb-4286-8df9-b97dae15b5bd/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"
-    },
-    {
-      "id": 6799021632,
-      "slug": "bb-break-bread-bible-prayer",
-      "name": "BB - Break Bread: Bible Prayer",
-      "genre": "Lifestyle",
-      "version": "1.1.4",
-      "description": "Break Bread connects daily Scripture, private reflection, and prayer with a Christian community.\n\nStart with the passage for your local day. Leave one private line or join that day's Scripture conversation. Share prayer requests anonymously, pray for others, and use report or block controls when needed.\n\nAI-assisted faith counsel helps organize spiritual questions toward prayer with clear safety boundaries. It does not replace pastoral, medical, mental-health, legal, or emergency support.\n\nThe Weekly Prayer Companion pairs you with one person for seven days, without profile browsing, photos, contact exchange, or open-ended chat.\n\nCore Scripture, community, prayer, safety, and crisis features are free. Optional Supporter access funds the service and unlocks extended counsel, the full original music library, and additional active seven-day programs.\n\nTerms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
-      "releaseDate": "2026-12-07T19:07:45Z",
-      "url": "https://apps.apple.com/us/app/bb-break-bread-bible-prayer/id6799021632",
-      "icon": "assets/icons/6799021632.jpg",
-      "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/55/35/17/55351745-2597-48c3-e28c-1c3cf62b20b8/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"
     },
     {
       "id": 6823166122,
