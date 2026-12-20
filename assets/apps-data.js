@@ -1,8 +1,32 @@
 window.PRIZM_APP_CATALOG = {
   "artistId": 1839727056,
-  "generatedAt": "2026-12-19T07:58:02.919Z",
+  "generatedAt": "2026-12-20T08:15:06.868Z",
   "source": "https://itunes.apple.com/lookup?id=1839727056&entity=software&country=us&limit=200",
   "apps": [
+    {
+      "id": 6799021632,
+      "slug": "bb-break-bread-bible-prayer",
+      "name": "BB - Break Bread: Bible Prayer",
+      "genre": "Lifestyle",
+      "version": "1.1.6",
+      "description": "Break Bread connects daily Scripture, private reflection, and prayer with a Christian community.\n\nStart with the passage for your local day. Leave one private line or join that day's Scripture conversation. Share prayer requests anonymously, pray for others, and use report or block controls when needed.\n\nAI-assisted faith counsel helps organize spiritual questions toward prayer with clear safety boundaries. It does not replace pastoral, medical, mental-health, legal, or emergency support.\n\nThe Weekly Prayer Companion pairs you with one person for seven days, without profile browsing, photos, contact exchange, or open-ended chat.\n\nCore Scripture, community, prayer, safety, and crisis features are free. Optional Supporter access funds the service and unlocks extended counsel, the full original music library, and additional active seven-day programs.\n\nTerms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
+      "releaseDate": "2026-12-19T20:09:31Z",
+      "url": "https://apps.apple.com/us/app/bb-break-bread-bible-prayer/id6799021632",
+      "icon": "assets/icons/6799021632.jpg",
+      "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6b/6e/04/6b6e040c-b0ea-c40d-8242-657d839e39c1/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"
+    },
+    {
+      "id": 6789324545,
+      "slug": "snore-recorder-bedside-audio",
+      "name": "Snore Recorder - Bedside Audio",
+      "genre": "Health & Fitness",
+      "version": "1.5.0",
+      "description": "Your partner says you snore. Now you can hear it yourself—and find out what actually helps.\n\nBedside Audio turns an overnight recording into a focused morning review. Instead of searching through hours of audio, hear selected snore-like clips, see when they happened, and compare how your nights change over time.\n\nONE TAP AT BEDTIME\n• Place your iPhone beside the bed, start recording, and lock the screen.\n• Bedside Audio continues recording in the background.\n• In the morning, see detected clip count, snore time included in the score, relative peak level, and your nightly score.\n\nHEAR THE EVIDENCE\n• Replay selected clips directly from the timeline.\n• Jump to marked moments without scrubbing through a full-night file.\n• Review uncertain clips and correct sounds that were classified incorrectly.\n\nBUILD YOUR BASELINE\n• Compare nightly scores and snore load as your history grows.\n• Notice quieter and louder nights with a clear seven-night view.\n• Keep dated results available on your iPhone.\n\nPRIVATE BY DESIGN\n• No account required.\n• No automatic cloud upload.\n• Analysis, results, and selected replay clips stay on this iPhone unless you choose to share them.\n• Delete individual nights whenever you want.\n\nTry 3 nights free. Then keep everything with one lifetime purchase—no subscription.\n\nBedside Audio is a wellness and awareness tool. It does not diagnose, monitor, or treat sleep apnea or any medical condition. Detection can vary with phone placement, room noise, and other people nearby.",
+      "releaseDate": "2026-12-19T19:50:03Z",
+      "url": "https://apps.apple.com/us/app/snore-recorder-bedside-audio/id6789324545",
+      "icon": "assets/icons/6789324545.jpg",
+      "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e8/fc/4e/e8fc4e9e-c3b0-c53f-536b-180440bcf742/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"
+    },
     {
       "id": 6755726235,
       "slug": "planned-daily-planner",
@@ -14,30 +38,6 @@ window.PRIZM_APP_CATALOG = {
       "url": "https://apps.apple.com/us/app/planned-daily-planner/id6755726235",
       "icon": "assets/icons/6755726235.jpg",
       "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ea/16/4d/ea164db5-3a5d-54cb-9df3-098989bbc729/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"
-    },
-    {
-      "id": 6799021632,
-      "slug": "bb-break-bread-bible-prayer",
-      "name": "BB - Break Bread: Bible Prayer",
-      "genre": "Lifestyle",
-      "version": "1.1.5",
-      "description": "Break Bread connects daily Scripture, private reflection, and prayer with a Christian community.\n\nStart with the passage for your local day. Leave one private line or join that day's Scripture conversation. Share prayer requests anonymously, pray for others, and use report or block controls when needed.\n\nAI-assisted faith counsel helps organize spiritual questions toward prayer with clear safety boundaries. It does not replace pastoral, medical, mental-health, legal, or emergency support.\n\nThe Weekly Prayer Companion pairs you with one person for seven days, without profile browsing, photos, contact exchange, or open-ended chat.\n\nCore Scripture, community, prayer, safety, and crisis features are free. Optional Supporter access funds the service and unlocks extended counsel, the full original music library, and additional active seven-day programs.\n\nTerms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
-      "releaseDate": "2026-12-19T00:08:38Z",
-      "url": "https://apps.apple.com/us/app/bb-break-bread-bible-prayer/id6799021632",
-      "icon": "assets/icons/6799021632.jpg",
-      "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3b/93/78/3b9378f0-cad5-a9b5-4c2c-a123ebc87b00/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"
-    },
-    {
-      "id": 6789324545,
-      "slug": "snore-recorder-bedside-audio",
-      "name": "Snore Recorder - Bedside Audio",
-      "genre": "Health & Fitness",
-      "version": "1.4",
-      "description": "Your partner says you snore. Now you can hear it yourself—and find out what actually helps.\n\nBedside Audio turns an overnight recording into a focused morning review. Instead of searching through hours of audio, hear selected snore-like clips, see when they happened, and compare how your nights change over time.\n\nONE TAP AT BEDTIME\n• Place your iPhone beside the bed, start recording, and lock the screen.\n• Bedside Audio continues recording in the background.\n• In the morning, see detected clip count, snore time included in the score, relative peak level, and your nightly score.\n\nHEAR THE EVIDENCE\n• Replay selected clips directly from the timeline.\n• Jump to marked moments without scrubbing through a full-night file.\n• Review uncertain clips and correct sounds that were classified incorrectly.\n\nBUILD YOUR BASELINE\n• Compare nightly scores and snore load as your history grows.\n• Notice quieter and louder nights with a clear seven-night view.\n• Keep dated results available on your iPhone.\n\nPRIVATE BY DESIGN\n• No account required.\n• No automatic cloud upload.\n• Analysis, results, and selected replay clips stay on this iPhone unless you choose to share them.\n• Delete individual nights whenever you want.\n\nTry 3 nights free. Then keep everything with one lifetime purchase—no subscription.\n\nBedside Audio is a wellness and awareness tool. It does not diagnose, monitor, or treat sleep apnea or any medical condition. Detection can vary with phone placement, room noise, and other people nearby.",
-      "releaseDate": "2026-12-16T21:15:25Z",
-      "url": "https://apps.apple.com/us/app/snore-recorder-bedside-audio/id6789324545",
-      "icon": "assets/icons/6789324545.jpg",
-      "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/49/a9/c7/49a9c7ba-589c-16ac-4cd0-2584eb8929a9/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"
     },
     {
       "id": 6760953122,
