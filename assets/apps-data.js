@@ -1,8 +1,20 @@
 window.PRIZM_APP_CATALOG = {
   "artistId": 1839727056,
-  "generatedAt": "2026-12-23T08:50:23.652Z",
+  "generatedAt": "2026-12-24T08:55:06.005Z",
   "source": "https://itunes.apple.com/lookup?id=1839727056&entity=software&country=us&limit=200",
   "apps": [
+    {
+      "id": 6799021632,
+      "slug": "bb-break-bread-bible-prayer",
+      "name": "BB - Break Bread: Bible Prayer",
+      "genre": "Lifestyle",
+      "version": "1.1.7",
+      "description": "Break Bread connects daily Scripture, private reflection, and prayer with a Christian community.\n\nStart with the passage for your local day. Leave one private line or join that day's Scripture conversation. Share prayer requests anonymously, pray for others, and use report or block controls when needed.\n\nAI-assisted faith counsel helps organize spiritual questions toward prayer with clear safety boundaries. It does not replace pastoral, medical, mental-health, legal, or emergency support.\n\nThe Weekly Prayer Companion pairs you with one person for seven days, without profile browsing, photos, contact exchange, or open-ended chat.\n\nCore Scripture, community, prayer, safety, and crisis features are free. Optional Supporter access funds the service and unlocks extended counsel, the full original music library, and additional active seven-day programs.\n\nTerms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
+      "releaseDate": "2026-12-23T21:31:25Z",
+      "url": "https://apps.apple.com/us/app/bb-break-bread-bible-prayer/id6799021632",
+      "icon": "assets/icons/6799021632.jpg",
+      "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/76/28/af/7628afd1-cbd3-e48b-cc8d-c57a36176be7/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"
+    },
     {
       "id": 6755726235,
       "slug": "planned-daily-planner",
@@ -26,18 +38,6 @@ window.PRIZM_APP_CATALOG = {
       "url": "https://apps.apple.com/us/app/snore-recorder-bedside-audio/id6789324545",
       "icon": "assets/icons/6789324545.jpg",
       "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/17/89/2d/17892d2a-64a3-38d1-1b82-443b03e76e41/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"
-    },
-    {
-      "id": 6799021632,
-      "slug": "bb-break-bread-bible-prayer",
-      "name": "BB - Break Bread: Bible Prayer",
-      "genre": "Lifestyle",
-      "version": "1.1.6",
-      "description": "Break Bread connects daily Scripture, private reflection, and prayer with a Christian community.\n\nStart with the passage for your local day. Leave one private line or join that day's Scripture conversation. Share prayer requests anonymously, pray for others, and use report or block controls when needed.\n\nAI-assisted faith counsel helps organize spiritual questions toward prayer with clear safety boundaries. It does not replace pastoral, medical, mental-health, legal, or emergency support.\n\nThe Weekly Prayer Companion pairs you with one person for seven days, without profile browsing, photos, contact exchange, or open-ended chat.\n\nCore Scripture, community, prayer, safety, and crisis features are free. Optional Supporter access funds the service and unlocks extended counsel, the full original music library, and additional active seven-day programs.\n\nTerms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
-      "releaseDate": "2026-12-19T20:09:31Z",
-      "url": "https://apps.apple.com/us/app/bb-break-bread-bible-prayer/id6799021632",
-      "icon": "assets/icons/6799021632.jpg",
-      "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6b/6e/04/6b6e040c-b0ea-c40d-8242-657d839e39c1/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"
     },
     {
       "id": 6760953122,
