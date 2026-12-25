@@ -153,7 +153,7 @@
         <div class="logo">F</div>
         <h1>Privacy Policy</h1>
         <p style="font-size: 18px; color: #2563EB; font-weight: 600;">Focused - Study Planner & Exam Tracker</p>
-        <p class="last-updated">Last Updated: May 28, 2026</p>
+        <p class="last-updated">Last Updated: December 25, 2026</p>
       </div>
 
       <div class="highlight-box">
@@ -163,7 +163,7 @@
           <li>No account sign-up is required</li>
           <li>No advertising SDKs are used</li>
           <li>No third-party analytics SDKs are used</li>
-          <li>Your study plans, subjects, sessions, wrong-answer items, and settings are stored locally on your device</li>
+          <li>Your study plans, subjects, sessions, wrong-answer items, and settings are stored locally on your device. If you leave iCloud sync on, your study data is also stored in your own private iCloud database (Apple), not on our servers</li>
           <li>Camera, Photo Library, Microphone, and Speech Recognition access are used only for features you choose to use</li>
           <li>Purchase status is processed by Apple and RevenueCat so Focused Pro can be unlocked and restored</li>
         </ul>
@@ -197,25 +197,25 @@
           <tr>
             <td><strong>Study Goals and Exam Plans</strong></td>
             <td>Create D-Day plans, exam goals, subject targets, and daily study plans</td>
-            <td>On your device</td>
+            <td>On your device / your private iCloud database if iCloud sync is on</td>
             <td>No</td>
           </tr>
           <tr>
             <td><strong>Subjects and Tasks</strong></td>
             <td>Organize study subjects, daily tasks, progress, and priorities</td>
-            <td>On your device</td>
+            <td>On your device / your private iCloud database if iCloud sync is on</td>
             <td>No</td>
           </tr>
           <tr>
             <td><strong>Focus Sessions and Study History</strong></td>
             <td>Track study time, session results, streaks, and statistics</td>
-            <td>On your device</td>
+            <td>On your device / your private iCloud database if iCloud sync is on</td>
             <td>No</td>
           </tr>
           <tr>
             <td><strong>Wrong-Answer Review Items</strong></td>
             <td>Save mistakes, review schedules, reasons, difficulty, and attached images</td>
-            <td>On your device</td>
+            <td>On your device / your private iCloud database if iCloud sync is on</td>
             <td>No</td>
           </tr>
           <tr>
@@ -273,22 +273,26 @@
         <li>Pro access state cached for app functionality</li>
       </ul>
 
-      <h3>3.2 App Group Storage for Widgets</h3>
+      <h3>3.2 iCloud Sync</h3>
+      <p>Focused can sync your study records, exams, plans and wrong-answer notes between your devices through iCloud. They are stored in your own private iCloud database, which belongs to your Apple Account; the developer cannot read it. You can turn sync off at any time in Settings. Local backups stay on your device and are not uploaded.</p>
+
+      <h3>3.3 App Group Storage for Widgets</h3>
       <p>Focused may use local App Group storage to share limited study summary data with its widgets and Live Activity components. This may include D-Day, today's
   study time, next task, streak, and progress display data.</p>
 
-      <h3>3.3 Photo Library Access</h3>
+      <h3>3.4 Photo Library Access</h3>
       <p>Focused uses Photo Library access only when needed for features such as selecting wrong-answer images or saving share cards. Images are not uploaded to our
   servers.</p>
 
-      <h3>3.4 Camera, Microphone, and Speech Recognition</h3>
+      <h3>3.5 Camera, Microphone, and Speech Recognition</h3>
       <p>Focused may use the Camera, Microphone, and Speech Recognition permissions when you choose to capture study images, record audio, or convert speech to text.
   Recordings and transcripts are stored locally unless you delete the app or remove them.</p>
 
-      <h3>3.5 Data Retention</h3>
+      <h3>3.6 Data Retention</h3>
       <ul>
         <li>Local data remains on your device until you delete it in the app or uninstall the app</li>
         <li>Deleting the app may remove locally stored Focused data from your device</li>
+        <li>If iCloud sync is on, synced data stays in your private iCloud database until you delete it in the app or remove it through your Apple Account's iCloud settings</li>
         <li>Purchase records are handled by Apple and RevenueCat so purchases can be restored</li>
       </ul>
 
@@ -371,6 +375,7 @@
       <ul>
         <li><strong>Camera and Photo Library:</strong> Used for image capture, image selection, and saving selected exports</li>
         <li><strong>Speech Recognition and Microphone:</strong> Used for recording and transcription features when enabled</li>
+        <li><strong>iCloud (CloudKit):</strong> Used to sync your study data between your devices through your own private iCloud database when iCloud sync is on</li>
         <li><strong>WidgetKit and ActivityKit:</strong> Used for widgets, Lock Screen, and Live Activity features where supported</li>
         <li><strong>Notifications:</strong> Used for study reminders and timer-related alerts where enabled</li>
       </ul>
@@ -385,7 +390,7 @@
       <h2>7. Data Security</h2>
       <p>We take reasonable steps to protect your data:</p>
       <ul>
-        <li><strong>Local-first design:</strong> Study data is stored on your device</li>
+        <li><strong>Local-first design:</strong> Study data is stored on your device; if iCloud sync is on, it is also stored in your private iCloud database, protected by Apple</li>
         <li><strong>iOS sandboxing:</strong> App data is protected by iOS app sandboxing</li>
         <li><strong>Secure purchases:</strong> Payments are processed by Apple through the App Store</li>
         <li><strong>No ad tracking:</strong> Focused does not integrate advertising trackers</li>
@@ -408,6 +413,7 @@
         <li><strong>View Data:</strong> Your study plans, subjects, tasks, sessions, statistics, and wrong-answer items are visible inside the app</li>
         <li><strong>Delete Data:</strong> You can delete or edit supported data inside the app</li>
         <li><strong>Permissions:</strong> You can revoke Camera, Photo Library, Microphone, Speech Recognition, and Notification permissions in iOS Settings</li>
+        <li><strong>iCloud Sync:</strong> You can turn iCloud sync off at any time in the app's Settings</li>
         <li><strong>Purchases:</strong> You can restore purchases using the Restore Purchases button</li>
       </ul>
 
@@ -451,6 +457,11 @@
           <li>Wrong-answer review items and attached images</li>
           <li>Voice recordings and transcripts created by the user</li>
           <li>Theme, widget, notification, and app settings</li>
+        </ul>
+
+        <p><strong>Data Synced Through iCloud (optional):</strong></p>
+        <ul>
+          <li>Study records, exams, plans, and wrong-answer notes, stored in the user's own private iCloud database when iCloud sync is on; the developer cannot read it</li>
         </ul>
 
         <p><strong>Data Processed by Third Parties for App Functionality:</strong></p>
