@@ -1,19 +1,31 @@
 window.PRIZM_APP_CATALOG = {
   "artistId": 1839727056,
-  "generatedAt": "2026-12-25T09:04:16.109Z",
+  "generatedAt": "2026-12-27T08:54:09.647Z",
   "source": "https://itunes.apple.com/lookup?id=1839727056&entity=software&country=us&limit=200",
   "apps": [
+    {
+      "id": 6756882811,
+      "slug": "focused-study-planner",
+      "name": "Focused: Study Planner",
+      "genre": "Education",
+      "version": "2.0",
+      "description": "Focused is a study planner for students preparing for exams.\n\nSet your exam date, and Focused turns your subjects and targets into a plan for every day until the exam. Study with the focus timer, keep your wrong answers to review on the right day, and see which subject is falling behind.\n\nTODAY IN ONE LIST\n• Your study plan, your own tasks and today's wrong-answer reviews together\n• Start the timer from any row\n\nPLANS THAT KEEP UP\n• A daily plan for each exam, worked out from your subjects, targets and study time\n• Several exams at once, each with its own plan and D-Day\n• Fell behind? Replan shows the changes before you apply them, and you can undo them\n\nFOCUS\n• Stopwatch or Pomodoro with three presets (25/5, 50/10, 90/20)\n• The timer stays on the Lock Screen and in the Dynamic Island\n• Edit, add or delete past study records\n\nWRONG-ANSWER NOTES\n• Save questions with a photo, a reason and a difficulty\n• Each one comes back on its review date\n• Weak spots by subject and reason\n\nALSO\n• Stats by day and subject\n• Home and Lock Screen widgets\n• Optional study and review reminders\n• Free iCloud sync between your devices\n• Two-column layout on iPhone Duo and in landscape\n\nFREE AND PRO\nFocused is free to start. Free includes the Today list, a plan for one exam, the focus timer and Pomodoro, the Lock Screen timer, D-Day, record editing, reminders, iCloud sync, up to 5 subjects, up to 20 wrong answers in review, your weakest subject and reason, and 7 days of stats.\n\nFocused Pro adds plans for several exams, replanning with a preview, unlimited subjects and wrong answers, all weak spots and the last 30 days, monthly stats, and all widgets, themes and share cards. Undoing a replan never needs Pro.\n\nFocused Pro is an optional in-app purchase. Prices and plans are shown in the app before you buy. If you own Focused Pro for life, you get every current and future Pro feature.\n\nTerms of Service: https://prizmchain.github.io/focused-terms-of-service.html\nPrivacy Policy: https://prizmchain.github.io/focused-privacy-policy.html",
+      "releaseDate": "2026-12-26T19:21:14Z",
+      "url": "https://apps.apple.com/us/app/focused-study-planner/id6756882811",
+      "icon": "assets/icons/6756882811.jpg",
+      "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/11/75/43/117543b1-5f54-4964-40b1-5035ae277e48/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg"
+    },
     {
       "id": 6799021632,
       "slug": "bb-break-bread-bible-prayer",
       "name": "BB - Break Bread: Bible Prayer",
       "genre": "Lifestyle",
-      "version": "1.1.8",
+      "version": "1.1.9",
       "description": "Break Bread connects daily Scripture, private reflection, and prayer with a Christian community.\n\nStart with the passage for your local day. Leave one private line or join that day's Scripture conversation. Share prayer requests anonymously, pray for others, and use report or block controls when needed.\n\nAI-assisted faith counsel helps organize spiritual questions toward prayer with clear safety boundaries. It does not replace pastoral, medical, mental-health, legal, or emergency support.\n\nThe Weekly Prayer Companion pairs you with one person for seven days, without profile browsing, photos, contact exchange, or open-ended chat.\n\nCore Scripture, community, prayer, safety, and crisis features are free. Optional Supporter access funds the service and unlocks extended counsel, the full original music library, and additional active seven-day programs.\n\nTerms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
-      "releaseDate": "2026-12-24T11:19:09Z",
+      "releaseDate": "2026-12-26T04:05:39Z",
       "url": "https://apps.apple.com/us/app/bb-break-bread-bible-prayer/id6799021632",
       "icon": "assets/icons/6799021632.jpg",
-      "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/25/a0/9e/25a09e96-f3c1-052d-0e94-b5805fe67f89/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"
+      "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4d/5a/f3/4d5af30d-2401-ba74-5033-16440ae89284/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"
     },
     {
       "id": 6755726235,
@@ -50,18 +62,6 @@ window.PRIZM_APP_CATALOG = {
       "url": "https://apps.apple.com/us/app/dayslip-daily-receipt-maker/id6760953122",
       "icon": "assets/icons/6760953122.jpg",
       "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a8/1e/d8/a81ed8d7-b94c-f7cd-c0b1-1a144390a178/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"
-    },
-    {
-      "id": 6756882811,
-      "slug": "focused-study-planner",
-      "name": "Focused: Study Planner",
-      "genre": "Education",
-      "version": "1.1.1",
-      "description": "Focused is a study planner built for students who need more than a simple to-do list.\n\nPlan each exam, organize subjects, start focused study sessions, and review mistakes before they become weak spots. Focused helps you turn a big test goal into daily actions you can actually follow.\n\nKey features:\n • Study planner for exams, subjects, and daily tasks\n • Focus timer for deep study sessions\n • Exam tracker with D-Day countdowns\n • Wrong-answer review to capture and revisit mistakes\n • Study history and stats to see where your time goes\n • Your study timer on the Lock Screen and in the Dynamic Island, plus home screen widgets\n • Two-column layout on iPhone Duo and in landscape\n\nFree and Pro:\nFocused is free to start. The free version includes core study planning, focus sessions, D-Day tracking, basic stats, limited subjects, and a limited wrong-answer review queue.\n\nFocused Pro unlocks advanced planning and long-term study management, including unlimited subjects, unlimited wrong answers, re-planning the rest of your day, monthly stats, all themes and share cards, and full widget access.\n\nFocused Pro is available through optional in-app purchases. Prices and available plans are shown in the app before purchase.\n\nFocused is useful for school exams, college entrance prep, certification study, homework planning, revision routines, and self-study schedules.\n\nInstead of only tracking time, Focused connects your plan, focus sessions, mistakes, and progress in one study workflow.\n\nTerms of Service: https://prizmchain.github.io/focused-terms-of-service.html\nPrivacy Policy: https://prizmchain.github.io/focused-privacy-policy.html",
-      "releaseDate": "2026-12-16T19:48:08Z",
-      "url": "https://apps.apple.com/us/app/focused-study-planner/id6756882811",
-      "icon": "assets/icons/6756882811.jpg",
-      "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4a/fa/96/4afa967d-a76c-9967-da99-eaedd7d24c0a/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg"
     },
     {
       "id": 6823117186,
