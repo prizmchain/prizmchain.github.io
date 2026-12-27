@@ -196,9 +196,9 @@
         </thead>
         <tbody>
           <tr>
-            <td><strong>Letters</strong> (name, title, message, and photos)</td>
+            <td><strong>Letters</strong> (name, title, and message; text only, no photos)</td>
             <td>Deliver the letter to the recipient once its opening conditions are met</td>
-            <td>Our server on Cloudflare (database and private photo storage)</td>
+            <td>Our server on Cloudflare (database)</td>
             <td>Linked to the sender's anonymous identifier, not to a name or account</td>
           </tr>
           <tr>
@@ -227,9 +227,15 @@
           </tr>
           <tr>
             <td><strong>Reports</strong></td>
-            <td>Review and block letters that break our rules</td>
+            <td>Block a reported letter immediately and automatically restrict senders whose letters are repeatedly reported or blocked</td>
             <td>Our server on Cloudflare</td>
             <td>The reason and contents of the report; the reporter's identity is not collected</td>
+          </tr>
+          <tr>
+            <td><strong>Moderation Counts</strong></td>
+            <td>Automatically restrict a sender's app when letter text is repeatedly rejected by our automatic text checks</td>
+            <td>Our server on Cloudflare</td>
+            <td>Linked to the anonymous identifier. Only the number of rejections is kept, not the rejected text</td>
           </tr>
           <tr>
             <td><strong>"Opened" Marker</strong></td>
@@ -247,6 +253,7 @@
         <li><span class="privacy-icon">x</span> A recipient's coordinates, in any database, log, analytics tool, or error report</li>
         <li><span class="privacy-icon">x</span> A recipient's IP address or device information stored together with letter data</li>
         <li><span class="privacy-icon">x</span> When or from where a recipient approached or opened a letter (senders see only "opened")</li>
+        <li><span class="privacy-icon">x</span> Photos, or access to your photo library (letters are text only)</li>
         <li><span class="privacy-icon">x</span> Contacts or address book</li>
         <li><span class="privacy-icon">x</span> Advertising identifiers for tracking</li>
         <li><span class="privacy-icon">x</span> Cross-app tracking data</li>
@@ -256,7 +263,7 @@
       <h2>3. Data Storage</h2>
 
       <h3>3.1 Our Server (Cloudflare)</h3>
-      <p>Letters, their opening conditions, the anonymous identifier, purchase records, and reports are stored on our server, database, and photo storage hosted by Cloudflare. Photos are kept in private storage and are sent only together with a short-lived viewing token that is issued after a letter's conditions are met. Letter pages do not include the letter's contents, photo addresses, or exact coordinates before then. Letter addresses cannot be guessed and are excluded from search engines.</p>
+      <p>Letters, their opening conditions, the anonymous identifier, purchase records, reports, and moderation counts are stored on our server and database hosted by Cloudflare. Letters contain text only; no photos are uploaded or stored. A letter's text is sent only together with a short-lived viewing token that is issued after the letter's conditions are met. Letter pages do not include the letter's contents or exact coordinates before then. Letter addresses cannot be guessed and are excluded from search engines.</p>
 
       <h3>3.2 On Your Device (Sender App)</h3>
       <p>The app keeps the anonymous identifier in your device's keychain, and keeps the unsent letter you are writing, emergency codes for your letters, and app settings on your device.</p>
@@ -269,7 +276,7 @@
         <li><strong>Free letters:</strong> kept for 30 days after they are opened. If not opened, they are deleted 60 days after the opening date</li>
         <li><strong>Paid letters:</strong> kept until they are opened, and deleted one year after they are opened. If a paid letter is never opened, it is deleted one year after its automatic opening time. Before then, recipients may save them as an image at any time</li>
         <li><strong>Automatic opening:</strong> every letter opens anywhere one year after the date it was sent</li>
-        <li><strong>Letters deleted by the sender:</strong> the link is disabled immediately, and the text and photos are permanently deleted within 7 days</li>
+        <li><strong>Letters deleted by the sender:</strong> the link is disabled immediately, and the text is permanently deleted within 7 days</li>
         <li><strong>Letters blocked following a report:</strong> blocked immediately and deleted after 30 days, except where retention is required by law</li>
         <li><strong>If the service shuts down:</strong> we will give notice 90 days in advance and, on the shutdown date, open all letters that are still locked so that recipients can save them</li>
       </ul>
@@ -290,13 +297,8 @@
             <td>Optional</td>
           </tr>
           <tr>
-            <td><strong>Photo Library</strong></td>
-            <td>To choose photos to attach to your letter</td>
-            <td>Optional</td>
-          </tr>
-          <tr>
             <td><strong>Add to Photo Library</strong></td>
-            <td>To save QR code images to Photos</td>
+            <td>To save QR code images to Photos (the app does not read your photo library)</td>
             <td>Optional</td>
           </tr>
           <tr>
@@ -311,12 +313,13 @@
       <h2>5. How Your Data Is Used</h2>
       <p>Your data is used only to provide the service:</p>
       <ul>
-        <li><strong>Letters and photos:</strong> To show the letter to the recipient after its conditions are met</li>
+        <li><strong>Letters:</strong> To show the letter to the recipient after its conditions are met</li>
         <li><strong>Opening conditions:</strong> To check on the server whether a letter can be opened</li>
         <li><strong>Recipient location:</strong> To calculate the distance to the place, once, and then discard it</li>
         <li><strong>Anonymous identifier:</strong> To show you the letters you sent and let you edit or delete them, without an account</li>
         <li><strong>Purchase records:</strong> To unlock paid letters and the lifetime pass and count each purchase once</li>
-        <li><strong>Reports:</strong> To review and block letters that break our rules, and to keep the service safe</li>
+        <li><strong>Reports:</strong> To block a reported letter immediately, automatically restrict senders with repeated reports or blocks, and keep the service safe</li>
+        <li><strong>Moderation counts:</strong> To automatically restrict a sender's app after repeated rejected text</li>
         <li><strong>"Opened" status:</strong> To tell the sender only that a letter has been opened. The recipient can turn off this notification before opening the letter</li>
       </ul>
       <p>We do not use your data for advertising, profiling, or cross-app tracking.</p>
@@ -325,8 +328,8 @@
 
       <h3>6.1 Cloudflare</h3>
       <ul>
-        <li><strong>Purpose:</strong> Host our server, the letter website, our database, and photo storage</li>
-        <li><strong>Data Processed:</strong> Letters (name, title, message, photos, and opening conditions) and the anonymous identifier are processed and stored on Cloudflare. A recipient's location also passes through our server on Cloudflare when it is checked, but it is not stored</li>
+        <li><strong>Purpose:</strong> Host our server, the letter website, and our database</li>
+        <li><strong>Data Processed:</strong> Letters (name, title, message, and opening conditions) and the anonymous identifier are processed and stored on Cloudflare. A recipient's location also passes through our server on Cloudflare when it is checked, but it is not stored</li>
         <li><strong>Privacy Policy:</strong> <a href="https://www.cloudflare.com/privacypolicy/" target="_blank">Cloudflare Privacy Policy</a></li>
       </ul>
 
@@ -355,8 +358,8 @@
       <p>We take reasonable steps to protect your data:</p>
       <ul>
         <li><strong>Server-side checks only:</strong> Whether a letter opens is decided on our server, never in the app or the browser</li>
-        <li><strong>Short-lived viewing tokens:</strong> Letter text and photos are sent only with a short-lived token issued after the conditions are met</li>
-        <li><strong>Private photo storage:</strong> Photos are not publicly accessible</li>
+        <li><strong>Short-lived viewing tokens:</strong> Letter text is sent only with a short-lived token issued after the conditions are met</li>
+        <li><strong>Automatic moderation:</strong> Letter text is checked automatically against keyword and rule lists, in the app and again on our server. Moderation does not use AI, and letter text is never sent to AI services or other third parties for moderation</li>
         <li><strong>Unguessable links:</strong> Letter addresses cannot be guessed and are not indexed by search engines</li>
         <li><strong>Attempt limits:</strong> Location checks and emergency code attempts are rate-limited</li>
         <li><strong>Secure purchases:</strong> Payments are processed by Apple through the App Store</li>
@@ -369,7 +372,7 @@
         <li>No account registration is required</li>
         <li>No public feed or public user profiles are provided</li>
         <li>Letters are shared only by the sender's link or QR code</li>
-        <li>Every letter page has a "Report" link</li>
+        <li>Every letter page has a "Report" link; one report blocks the letter immediately</li>
       </ul>
 
       <h2>9. Your Rights and Choices</h2>
@@ -377,7 +380,7 @@
       <h3>9.1 Access and Control</h3>
       <ul>
         <li><strong>View and Edit:</strong> The letters you sent are listed in the app, where you can edit or delete them</li>
-        <li><strong>Permissions:</strong> You can revoke Location and Photo Library permissions in iOS Settings</li>
+        <li><strong>Permissions:</strong> You can revoke Location and Add to Photo Library permissions in iOS Settings</li>
         <li><strong>Recipients:</strong> Can turn off the "opened" notification to the sender before opening a letter, report a letter, or block a sender</li>
         <li><strong>Purchases:</strong> You can restore purchases from the app's Settings</li>
       </ul>
@@ -385,7 +388,7 @@
       <h3>9.2 Delete All My Data</h3>
       <p>You can delete any letter you sent from the app at any time. To delete everything, use Settings -> Delete all my data in the app:</p>
       <ul>
-        <li><strong>On our server:</strong> every letter sent from this app is permanently deleted right away, including its photos and emergency-code attempt records, and its link stops working. Your lifetime-pass usage records and the record of your anonymous identifier are also deleted</li>
+        <li><strong>On our server:</strong> every letter sent from this app is permanently deleted right away, including its emergency-code attempt records, and its link stops working. Your lifetime-pass usage records and the record of your anonymous identifier are also deleted</li>
         <li><strong>On your device:</strong> the unsent letter you were writing, the emergency codes saved on the device, the anonymous identifier, and the app's saved data are deleted. The app then starts with a new anonymous identifier</li>
         <li><strong>What remains:</strong> purchase records (store transaction ID, product, and purchase time), so that the same purchase cannot be credited twice, and reports and block counts concerning letters you sent, which we keep for safety. This action does not delete purchase records held by Apple or RevenueCat</li>
       </ul>
@@ -395,7 +398,7 @@
       <p>A letter's contents are shown only to whoever opens its link after the conditions are met. We may disclose information only if required by law or necessary to protect our rights, property, or safety.</p>
 
       <h2>11. International Users</h2>
-      <p>Letterpin may be used in multiple countries and regions. Our server, database, and photo storage run on Cloudflare's infrastructure, and purchase processing involves Apple and RevenueCat, which may process data in accordance with their own privacy policies and applicable laws.</p>
+      <p>Letterpin may be used in multiple countries and regions. Our server and database run on Cloudflare's infrastructure, and purchase processing involves Apple and RevenueCat, which may process data in accordance with their own privacy policies and applicable laws.</p>
 
       <h2>12. Changes to This Privacy Policy</h2>
       <p>We may update this Privacy Policy from time to time. We will notify users by:</p>
@@ -417,10 +420,11 @@
 
         <p><strong>Data Stored on Our Server (Cloudflare):</strong></p>
         <ul>
-          <li>Letters written by senders (name, title, message, and photos) and their opening conditions (place, date, and hint)</li>
+          <li>Letters written by senders (name, title, and message; text only, no photos) and their opening conditions (place, date, and hint)</li>
           <li>An anonymous identifier for each sender's app (no account sign-up)</li>
           <li>Purchase records (store transaction ID, product, and purchase time)</li>
           <li>Reports (reason and contents)</li>
+          <li>Counts of rejected letter text per anonymous identifier (not the text itself)</li>
         </ul>
 
         <p><strong>Data Stored Locally on Device:</strong></p>
@@ -430,11 +434,12 @@
 
         <p><strong>Data Processed by Third Parties for App Functionality:</strong></p>
         <ul>
-          <li>Hosting, database, and photo storage through Cloudflare</li>
+          <li>Hosting and database through Cloudflare</li>
           <li>Purchase confirmation through Apple and RevenueCat, using the anonymous identifier only</li>
         </ul>
 
         <p><strong>Location:</strong> The sender app uses location only while picking a place on the map. A recipient's location is used only to check arrival after they press a button, is discarded right after the distance is calculated, and is never stored or shown to the sender.</p>
+        <p><strong>Moderation:</strong> Fully automatic, using keyword and rule lists in the app and on our server. One report blocks a letter immediately. No letter text is sent to AI services or other third parties for moderation.</p>
         <p><strong>Tracking:</strong> Letterpin does not track you across apps or websites.</p>
         <p><strong>Advertising:</strong> Letterpin does not show ads and does not use advertising or analytics tools.</p>
         <p><strong>Deletion:</strong> Settings -> Delete all my data permanently deletes every letter sent from the app on our server right away.</p>
