@@ -1,8 +1,20 @@
 window.PRIZM_APP_CATALOG = {
   "artistId": 1839727056,
-  "generatedAt": "2026-12-27T08:54:09.647Z",
+  "generatedAt": "2026-12-30T09:23:49.785Z",
   "source": "https://itunes.apple.com/lookup?id=1839727056&entity=software&country=us&limit=200",
   "apps": [
+    {
+      "id": 6789324545,
+      "slug": "snore-recorder-bedside-audio",
+      "name": "Snore Recorder - Bedside Audio",
+      "genre": "Health & Fitness",
+      "version": "1.7.0",
+      "description": "Your partner says you snore. Now you can hear it yourself—and find out what actually helps.\n\nBedside Audio turns an overnight recording into a focused morning review. Instead of searching through hours of audio, hear selected snore-like clips, see when they happened, and compare how your nights change over time.\n\nONE TAP AT BEDTIME\n• Place your iPhone beside the bed, start recording, and lock the screen.\n• Bedside Audio continues recording in the background.\n• In the morning, see detected clip count, snore time included in the score, relative peak level, and your nightly score.\n\nHEAR THE EVIDENCE\n• Replay selected clips directly from the timeline.\n• Jump to marked moments without scrubbing through a full-night file.\n• Review uncertain clips and correct sounds that were classified incorrectly.\n\nBUILD YOUR BASELINE\n• Compare nightly scores and snore load as your history grows.\n• Notice quieter and louder nights with a clear seven-night view.\n• Keep dated results available on your iPhone.\n\nPRIVATE BY DESIGN\n• No account required.\n• No automatic cloud upload.\n• Analysis, results, and selected replay clips stay on this iPhone unless you choose to share them.\n• Delete individual nights whenever you want.\n\nTry 3 nights free. Then keep everything with one lifetime purchase—no subscription.\n\nBedside Audio is a wellness and awareness tool. It does not diagnose, monitor, or treat sleep apnea or any medical condition. Detection can vary with phone placement, room noise, and other people nearby.",
+      "releaseDate": "2026-12-29T11:28:52Z",
+      "url": "https://apps.apple.com/us/app/snore-recorder-bedside-audio/id6789324545",
+      "icon": "assets/icons/6789324545.jpg",
+      "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f0/45/76/f045764f-27e4-d4c5-9320-b53a5be566ce/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"
+    },
     {
       "id": 6756882811,
       "slug": "focused-study-planner",
@@ -38,18 +50,6 @@ window.PRIZM_APP_CATALOG = {
       "url": "https://apps.apple.com/us/app/planned-daily-planner/id6755726235",
       "icon": "assets/icons/6755726235.jpg",
       "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bd/3c/d9/bd3cd9d3-87a8-02c5-e3cc-19b3ebac7c20/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
-    },
-    {
-      "id": 6789324545,
-      "slug": "snore-recorder-bedside-audio",
-      "name": "Snore Recorder - Bedside Audio",
-      "genre": "Health & Fitness",
-      "version": "1.6.0",
-      "description": "Your partner says you snore. Now you can hear it yourself—and find out what actually helps.\n\nBedside Audio turns an overnight recording into a focused morning review. Instead of searching through hours of audio, hear selected snore-like clips, see when they happened, and compare how your nights change over time.\n\nONE TAP AT BEDTIME\n• Place your iPhone beside the bed, start recording, and lock the screen.\n• Bedside Audio continues recording in the background.\n• In the morning, see detected clip count, snore time included in the score, relative peak level, and your nightly score.\n\nHEAR THE EVIDENCE\n• Replay selected clips directly from the timeline.\n• Jump to marked moments without scrubbing through a full-night file.\n• Review uncertain clips and correct sounds that were classified incorrectly.\n\nBUILD YOUR BASELINE\n• Compare nightly scores and snore load as your history grows.\n• Notice quieter and louder nights with a clear seven-night view.\n• Keep dated results available on your iPhone.\n\nPRIVATE BY DESIGN\n• No account required.\n• No automatic cloud upload.\n• Analysis, results, and selected replay clips stay on this iPhone unless you choose to share them.\n• Delete individual nights whenever you want.\n\nTry 3 nights free. Then keep everything with one lifetime purchase—no subscription.\n\nBedside Audio is a wellness and awareness tool. It does not diagnose, monitor, or treat sleep apnea or any medical condition. Detection can vary with phone placement, room noise, and other people nearby.",
-      "releaseDate": "2026-12-22T12:26:04Z",
-      "url": "https://apps.apple.com/us/app/snore-recorder-bedside-audio/id6789324545",
-      "icon": "assets/icons/6789324545.jpg",
-      "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/17/89/2d/17892d2a-64a3-38d1-1b82-443b03e76e41/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"
     },
     {
       "id": 6760953122,
