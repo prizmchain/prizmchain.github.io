@@ -212,7 +212,7 @@
             <td><strong>Random App Token</strong></td>
             <td>A random identifier created by the server so your phone can reach your pair. It is not linked to your name, email or Apple ID</td>
             <td>Our server / your device</td>
-            <td>While your pair exists; removed from the phone when you sign out</td>
+            <td>While your pair exists; deleted from the server when either of you disconnects, and removed from the phone when you sign out</td>
           </tr>
           <tr>
             <td><strong>Meetup Details</strong></td>
@@ -301,7 +301,7 @@
       </ul>
 
       <h3>3.4 On Your Device</h3>
-      <p>Your phone stores your app token, your tickets and date record copies, and app settings. Signing out on the phone deletes these from the device.</p>
+      <p>Your phone stores your app token, your tickets and date record copies, and app settings. Signing out or disconnecting removes the token; your past tickets stay on the phone until you tap "Delete past tickets" or delete the app.</p>
 
       <h2>4. Permissions We Request</h2>
       <table>
@@ -443,7 +443,7 @@
         <li><strong>Withdraw consent:</strong> You can withdraw all or part of your consent at any time with "Change location consent" in the app. When you withdraw, we delete your current location, your route and departure time in every date record, places only you recorded, and your location use log</li>
         <li><strong>Pause:</strong> You can pause location sharing at any time during a meetup with "Pause my location". Your position disappears from your partner's screen immediately</li>
         <li><strong>View and correct:</strong> You can view when and to whom your location was provided in "Location sharing history", and request access, notice or correction by email</li>
-        <li><strong>Delete:</strong> You can delete a date record in the app, or ask us by email to delete your data</li>
+        <li><strong>Delete:</strong> You can delete a date record in the app, or delete all of your pair's data with "Disconnect and delete all data". The location use log (no coordinates) is kept for 6 months as required by law</li>
       </ul>
 
       <h3>8.5 Destruction</h3>
@@ -483,8 +483,10 @@
       <h3>11.2 Data Deletion</h3>
       <ul>
         <li><strong>Delete a date record:</strong> Open the record and tap "Delete this record". It is removed from the server for both of you. Each phone's own copy is deleted on that phone</li>
-        <li><strong>Sign out on this phone:</strong> Withdraws your location consent (deleting your location data on the server as described in 8.4) and deletes your token, tickets and date record copies from the phone</li>
-        <li><strong>Everything else:</strong> To delete your pair, names and meetup details from the server, email us at <a href="mailto:prizm_kr@hotmail.com">prizm_kr@hotmail.com</a> with your pair's names and we will delete them</li>
+        <li><strong>Sign out on this phone:</strong> Withdraws your location consent (deleting your location data on the server as described in 8.4) and removes your token from the phone. Past tickets stay on the phone</li>
+        <li><strong>Disconnect and delete all data:</strong> In the Us tab, tap "Disconnect and delete all data". This immediately deletes from our server, for both of you: the pair, names, pairing code, all meetups, live locations, date records, consent records and push tokens. Your partner's app simply shows that the connection has ended. Only the location use log (times, purpose and counts, with no names, places or coordinates) is kept for 6 months as required by the Act on the Protection and Use of Location Information, then deleted</li>
+        <li><strong>Past tickets on your phone:</strong> Tickets already made stay on each phone after disconnecting. Tap "Delete past tickets" to remove them from your phone</li>
+        <li><strong>Need help?</strong> You can also email us at <a href="mailto:prizm_kr@hotmail.com">prizm_kr@hotmail.com</a></li>
         <li>Uninstalling the app removes data stored on your device</li>
         <li>Purchase history remains managed by Apple and RevenueCat for purchase restoration and fraud prevention</li>
       </ul>
